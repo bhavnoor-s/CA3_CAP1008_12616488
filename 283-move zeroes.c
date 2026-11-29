@@ -1,0 +1,16 @@
+int index = 0;
+
+    for(int i = 0; i < numsSize; i++) {
+
+        if(nums[i] != 0) {
+            nums[index] = nums[i];
+            index++;
+        }
+    }
+
+    while(index < numsSize) {
+        nums[index] = 0;
+        index++;
+    }
+}
+    
